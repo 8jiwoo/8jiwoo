@@ -6,8 +6,8 @@ NYPY2S2 DIT. I oil paint and do digital art in my free time. Interning in 2027.
 - 
 
 ## Stuff I've built
-- **[PlateLoop](https://github.com/8jiwoo/plateloop)**
-- **[My portfolio](https://8jiwoo.github.io/)**
+- **[PlateLoop](https://github.com/8jiwoo/plateloop)** (a sustainability hackathon project worked on over the course of a month)
+- **[My portfolio](https://8jiwoo.github.io/)** (a 360 illustrated experience that blends technology with art)
 
 
 
