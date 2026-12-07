@@ -1,6 +1,6 @@
 # Hi
 
-NYPY2S2 DIT. I oil paint and do digital art in my free time. Interning in 2027.
+NYPY2S2 DIT. I draw and paint for fun. SE intern in 2027.
 
 ## Art
 - 
