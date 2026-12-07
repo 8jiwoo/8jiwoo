@@ -15,8 +15,6 @@ NYPY2S2 DIT. I oil paint and do digital art in my free time. Interning in 2027.
 
 ## Languages I speak
 
-| Language | Level |
-| --- | --- |
 | Korean | Native |
 | English | Native |
 | Chinese | I try my best |
