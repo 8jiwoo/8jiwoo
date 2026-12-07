@@ -1,11 +1,15 @@
 # Hi
 
-NYP Y2S2. 
+NYPY2S2 DIT. I oil paint and do digital art in my free time. Interning in 2027.
+
+## Art
+- 
 
 ## Stuff I've built
-
 - **[PlateLoop](https://github.com/8jiwoo/plateloop)**
 - **[My portfolio](https://8jiwoo.github.io/)**
+
+
 
 
 
